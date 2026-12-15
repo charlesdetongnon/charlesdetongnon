@@ -1,7 +1,9 @@
 
 <!-- ================= PROFILE BANNER ================= -->
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Charles Amani - Energy Engineering Portfolio"/>
+  <img src="assets/profile-banner.png.png"
+     width="100%"
+     alt="Charles Amani - Energy Engineering Portfolio"/>
 </div>
 
 <h1 align="center">Hi there, I'm Charles Amani 👋</h1>
