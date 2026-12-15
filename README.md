@@ -1,16 +1,33 @@
 
 <!-- ================= PROFILE BANNER ================= -->
+
 <div align="center">
+
   <img src="assets/profile-banner.png.png"
-     width="100%"
-     alt="Charles Amani - Energy Engineering Portfolio"/>
+       width="100%"
+       alt="Charles Amani - Energy Engineering Portfolio"/>
+
+  <h1>Welcome to my GitHub profile! 👋</h1>
+
+  <h3>
+    Energy Engineering & Technology
+  </h3>
+
+  <p>
+    Renewable Energy • Green Hydrogen • Energy Modelling
+    • Data Science
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Research-16A34A?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Engineering-0284C7?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Innovation-16A34A?style=flat-square"/>
+  </p>
+
 </div>
 
-<h1 align="center">Hi there, I'm Charles Amani DETONGNON👋</h1>
+---
 
-<h3 align="center">
-  Energy Engineering | Green Hydrogen Technology | Renewable Energy Systems
-</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=21&pause=1000&color=16A34A&center=true&vCenter=true&width=750&lines=Exploring+Sustainable+Energy+Solutions;Green+Hydrogen+%26+Electrochemical+Technologies;Energy+Modelling+%26+Simulation;Machine+Learning+for+Energy+Systems;Engineering+Meets+Data+Science" alt="Typing SVG"/>
