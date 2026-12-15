@@ -6,7 +6,7 @@
      alt="Charles Amani - Energy Engineering Portfolio"/>
 </div>
 
-<h1 align="center">Hi there, I'm Charles Amani 👋</h1>
+<h1 align="center">Hi there, I'm Charles Amani DETONGNON👋</h1>
 
 <h3 align="center">
   Energy Engineering | Green Hydrogen Technology | Renewable Energy Systems
@@ -20,7 +20,7 @@
 
 ## 👨‍🎓 About Me
 
-I'm an **MSc candidate in Green Hydrogen Production and Technology**, supported by the WASCAL scholarship, with an academic background in Energy and Electromechanical Engineering from Félix Houphouët-Boigny University.
+I'm an **MSc candidate in Green Hydrogen Production and Technology**, supported by the WASCAL scholarship, with an academic background in Energy and Electromechanical Engineering.
 
 My interests lie at the intersection of **renewable energy systems, electrochemistry, scientific computing and data-driven modelling**.
 
