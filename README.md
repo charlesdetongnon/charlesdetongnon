@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img src="assets/Wind_turbines_and_hydrogen_facility_3025ac80.gif"
+  <img src="assets/Renewable Energy and Green Hydrogen Landscape (1).png"
        width="100%"
        alt="Charles Amani - Energy Engineering Portfolio"/>
 
