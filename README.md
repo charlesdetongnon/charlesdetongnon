@@ -37,7 +37,7 @@
 
 ## 👨‍🎓 About Me
 
-I'm an **MSc candidate in Green Hydrogen Production and Technology**, supported by the WASCAL scholarship, with an academic background in Energy and Electromechanical Engineering.
+I'm an **MSc candidate in Green Hydrogen Production and Technology**, with an academic background in Energy and Electromechanical Engineering.
 
 My interests lie at the intersection of **renewable energy systems, electrochemistry, scientific computing and data-driven modelling**.
 
