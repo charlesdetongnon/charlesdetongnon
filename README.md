@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img src="assets/profile-assets/energy-banner.png.png"
+  <img src="assets/profile-assets/energy-banner.png"
        width="100%"
        alt="Charles Amani - Energy Engineering Portfolio"/>
 
