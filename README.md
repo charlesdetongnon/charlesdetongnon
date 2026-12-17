@@ -1,7 +1,7 @@
 
 <!-- ================= PROFILE BANNER ================= -->
 
-<div align="center">
+<div align="center"> 
 
   <img src="assets/Renewable Energy and Green Hydrogen Landscape (1).png"
        width="100%"
