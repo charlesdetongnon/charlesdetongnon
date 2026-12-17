@@ -3,7 +3,7 @@
 
 <div align="center">
 
-  <img src="assets/energy-banner.png.png"
+  <img src="assets/assets/Wind_turbines_and_hydrogen_facility_3025ac80.gif"
        width="100%"
        alt="Charles Amani - Energy Engineering Portfolio"/>
 
